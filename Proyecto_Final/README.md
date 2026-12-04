@@ -56,7 +56,7 @@ El diseño de hardware (`casa_domotica`) integra el sistema de procesamiento Zyn
 
 El firmware bare-metal desarrollado en C ejecuta un lazo de control determinístico con base de tiempo de **50 ms**, apoyado en los contadores de hardware de 50 MHz (`20 ns` por tick) para mediciones de alta precisión:
 
-* **Iluminación Asistencial (PIR):** Al detectar movimiento, enciende los 3 LEDs y mantiene un temporizador de retención de **5.0 segundos** (`100 ciclos × 50 ms`), evitando desplazamientos a oscuras.
+* **Iluminación Asistencial (PIR):** Al detectar movimiento, enciende los 2 LEDs y mantiene un temporizador de retención de **5.0 segundos** (`100 ciclos × 50 ms`), evitando desplazamientos a oscuras.
 * **Protección contra Lluvia (Servomotores):** Si el sensor de humedad detecta lluvia, ambos servomotores giran automáticamente a **0° (ventanas cerradas)**. En condiciones secas permanecen a **90° (ventanas abiertas)**.
 * **Climatización con Histéresis (DHT11 + Ventilador):** Cada **2.0 segundos** (`40 ciclos × 50 ms`) se lee la temperatura vía protocolo 1-Wire medido con `TCR0` del Timer 0:
   * **Temperatura $\ge 23\text{ }^\circ\text{C}$:** Enciende el motoventilador.
