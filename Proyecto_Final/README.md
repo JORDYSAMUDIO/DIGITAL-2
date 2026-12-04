@@ -24,7 +24,7 @@ Los adultos mayores y las personas con discapacidades motoras o enfermedades deg
 
 El diseño de hardware (`casa_domotica`) integra el sistema de procesamiento Zynq (`processing_system7_0`) operando con un reloj de fábrica **FCLK_CLK0 de 50 MHz**, conectado mediante **AXI SmartConnect** a cuatro periféricos principales en la lógica programable (PL):
 
-![Diagrama de Bloques en Vivado](docs/block_design.png)
+![Diagrama de Bloques en Vivado](Docs/diag_bloq.jpeg)
 
 1. **`axi_gpio_0` (Sensores y Actuadores):**
    * **Canal 1 (`sensores_in` - Entrada de 2 bits):** Lectura del sensor digital de humedad/lluvia y del sensor infrarrojo pasivo de movimiento (PIR).
