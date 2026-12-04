@@ -66,11 +66,12 @@ El firmware bare-metal desarrollado en C ejecuta un lazo de control determiníst
 
 ## 🎥 Demostración en Video
 
-(https://youtu.be/uiYF63_9yjw)
 
-* [ ] **Prueba 1:** Activación de iluminación asistencial (5s) mediante sensor PIR.
-* [ ] **Prueba 2:** Cierre automático de ventanas (servomotores) ante detección de humedad.
-* [ ] **Prueba 3:** Control térmico del motoventilador con sensor DHT11 y monitoreo por terminal UART (`115200 bps`).
+
+
+* [https://youtu.be/oDDmKsRD9P4 ] **Prueba 1:** Activación de iluminación asistencial (5s) mediante sensor PIR.
+* [https://youtu.be/uiYF63_9yjw] **Prueba 2:** Cierre automático de ventanas (servomotores) ante detección de humedad.
+* [https://youtu.be/5fs3jQ5ap5o] **Prueba 3:** Control térmico del motoventilador con sensor DHT11 y monitoreo por terminal UART (`115200 bps`).
 
 ---
 
