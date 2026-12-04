@@ -75,11 +75,7 @@ El firmware bare-metal desarrollado en C ejecuta un lazo de control determiníst
 
 ---
 
-## 🚀 Instrucciones de Despliegue
 
-1. **Vivado:** Abrir el proyecto o reconstruir el *Block Design* ejecutando `source hardware/scripts/casa_domotica.tcl` en la consola Tcl de Vivado, generar el *Bitstream* y exportar el hardware (`File -> Export -> Export Hardware` incluyendo el bitstream `.xsa`).
-2. **Vitis:** Crear un *Platform Project* a partir del archivo `.xsa` generado e importar `software/vitis_app/src/main.c`.
-3. **Ejecución:** Conectar la Zybo Z7 vía USB-JTAG/UART, abrir una terminal serial a **115200 baudios** y ejecutar `Launch on Hardware`.
 
 ## 💻 Código Fuente (Vitis Bare-Metal C)
 
