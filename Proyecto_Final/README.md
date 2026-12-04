@@ -66,7 +66,7 @@ El firmware bare-metal desarrollado en C ejecuta un lazo de control determiníst
 
 ## 🎥 Demostración en Video
 
-*(Próximamente: agregar aquí los enlaces a YouTube/Drive o los archivos `.mp4` subidos a la carpeta `/media`)*
+(https://youtu.be/uiYF63_9yjw)
 
 * [ ] **Prueba 1:** Activación de iluminación asistencial (5s) mediante sensor PIR.
 * [ ] **Prueba 2:** Cierre automático de ventanas (servomotores) ante detección de humedad.
