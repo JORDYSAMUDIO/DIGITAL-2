@@ -3,7 +3,7 @@
 
 Proyecto final de **Electrónica Digital II**. Integra supervisión ambiental y detección de presencia con automatización de ventanas, ventilación e iluminación asistencial.
 
-> **Estado reportado por el equipo:** implementación integrada y funcionamiento satisfactorio en la plataforma Zybo Z7. Las evidencias audiovisuales originales se enlazan al final de este documento.
+
 
 ## Objetivo general
 Diseñar e implementar un sistema domótico asistencial sobre la plataforma Zybo Z7, capaz de adquirir información de sensores ambientales y de presencia y ejecutar acciones automáticas sobre actuadores mediante el sistema de procesamiento Zynq y periféricos AXI.
