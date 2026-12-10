@@ -28,7 +28,6 @@ Diseñar e implementar un sistema domótico asistencial sobre la plataforma Zybo
 | Ventanas | Dos salidas PWM de temporizadores AXI | PWM nominal de 50 Hz; posiciones usadas por la lógica: 0° y 90°. |
 
 ## Arquitectura
-La captura original del Block Design se conserva en [`Docs/vivado_block_design.jpeg`](Docs/vivado_block_design.jpeg).
 
 ![Block Design de Vivado](Docs/vivado_block_design.jpeg)
 
