@@ -28,9 +28,9 @@ Diseñar e implementar un sistema domótico asistencial sobre la plataforma Zybo
 | Ventanas | Dos salidas PWM de temporizadores AXI | PWM nominal de 50 Hz; posiciones usadas por la lógica: 0° y 90°. |
 
 ## Arquitectura
-La captura original del Block Design se conserva en [`media/diagrams/vivado_block_design.jpeg`](media/diagrams/vivado_block_design.jpeg).
+La captura original del Block Design se conserva en [`media/diagrams/vivado_block_design.jpeg`](Docs/vivado_block_design.jpeg).
 
-![Block Design de Vivado](media/diagrams/vivado_block_design.jpeg)
+![Block Design de Vivado](Docs/vivado_block_design.jpeg)
 
 El diagrama muestra el Zynq7 Processing System, dos AXI GPIO, dos AXI Timer, AXI SmartConnect, Processor System Reset y las interfaces externas `sensores_in`, `actuadores_out`, `dht11`, `servo1_pwm` y `servo2_pwm`.
 
@@ -81,7 +81,7 @@ El equipo reporta que el sistema funcionó satisfactoriamente en el montaje fina
 - Publicar los proyectos fuente de Vivado y Vitis y los archivos de restricciones para facilitar la reproducción completa.
 
 ## Código fuente
-El firmware disponible está en [`software/vitis/src/main.c`](software/vitis/src/main.c).
+El firmware disponible está en [`software/vitis/src/main.c`](src/main.c).
 
 ## Autores
 - Jordy Andrey Samudio Garcia
