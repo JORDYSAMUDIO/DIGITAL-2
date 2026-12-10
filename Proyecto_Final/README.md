@@ -1,5 +1,5 @@
 
-## Sistema domótico asistencial basado en Zybo Z7 (Zynq-7000)
+# Sistema domótico asistencial basado en Zybo Z7 (Zynq-7000)
 
 Proyecto final de **Electrónica Digital II**. Integra supervisión ambiental y detección de presencia con automatización de ventanas, ventilación e iluminación asistencial.
 
