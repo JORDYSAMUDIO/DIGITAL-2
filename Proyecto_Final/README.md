@@ -3,6 +3,13 @@
 
 Proyecto final de **Electrónica Digital II**. Integra supervisión ambiental y detección de presencia con automatización de ventanas, ventilación e iluminación asistencial.
 
+## 📋 Contextualización y Problemática
+
+Los adultos mayores y las personas con discapacidades motoras o enfermedades degenerativas enfrentan severas barreras físicas para interactuar con los elementos básicos de su hogar.
+
+* **Alcance global:** Cerca de 1.300 millones de personas (aproximadamente el 16 % de la población mundial) viven con alguna discapacidad significativa (OMS).
+* **Contexto nacional:** En Colombia, el 7.1 % de la población presenta alguna limitación física o motora permanente (DANE).
+* **Riesgo en el hogar:** Más del 60 % de los accidentes domésticos en este grupo poblacional ocurren al desplazarse a oscuras o por el esfuerzo físico que implican tareas cotidianas como cerrar una ventana ante cambios climáticos (Minsalud / SISPRO).
 
 
 ## Objetivo general
