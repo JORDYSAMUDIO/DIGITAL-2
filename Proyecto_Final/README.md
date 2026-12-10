@@ -41,8 +41,6 @@ Diseñar e implementar un sistema domótico asistencial sobre la plataforma Zybo
 El diagrama muestra el Zynq7 Processing System, dos AXI GPIO, dos AXI Timer, AXI SmartConnect, Processor System Reset y las interfaces externas `sensores_in`, `actuadores_out`, `dht11`, `servo1_pwm` y `servo2_pwm`.
 # Firmware bare-metal en C
 
-Archivo fuente: [`../../software/vitis/src/main.c`](../../software/vitis/src/main.c).
-
 ## Organización funcional
 1. Direcciones base tomadas de `xparameters.h`.
 2. Parámetros de reloj, PWM, umbrales térmicos, ángulos y polaridades.
