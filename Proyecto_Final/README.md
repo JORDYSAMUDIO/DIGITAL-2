@@ -39,7 +39,8 @@ Diseñar e implementar un sistema domótico asistencial sobre la plataforma Zybo
 ![Block Design de Vivado](Docs/vivado_block_design.jpeg)
 
 El diagrama muestra el Zynq7 Processing System, dos AXI GPIO, dos AXI Timer, AXI SmartConnect, Processor System Reset y las interfaces externas `sensores_in`, `actuadores_out`, `dht11`, `servo1_pwm` y `servo2_pwm`.
-# Firmware bare-metal en C
+
+# Firmware en C
 
 ## Organización funcional
 1. Direcciones base tomadas de `xparameters.h`.
