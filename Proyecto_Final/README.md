@@ -39,7 +39,27 @@ Diseñar e implementar un sistema domótico asistencial sobre la plataforma Zybo
 ![Block Design de Vivado](Docs/vivado_block_design.jpeg)
 
 El diagrama muestra el Zynq7 Processing System, dos AXI GPIO, dos AXI Timer, AXI SmartConnect, Processor System Reset y las interfaces externas `sensores_in`, `actuadores_out`, `dht11`, `servo1_pwm` y `servo2_pwm`.
+# Firmware bare-metal en C
 
+Archivo fuente: [`../../software/vitis/src/main.c`](../../software/vitis/src/main.c).
+
+## Organización funcional
+1. Direcciones base tomadas de `xparameters.h`.
+2. Parámetros de reloj, PWM, umbrales térmicos, ángulos y polaridades.
+3. Acceso a registros mediante `Xil_In32` y `Xil_Out32`.
+4. Control de servomotores con `angulo_a_ticks`, `servo_init` y `servo_set_angle`.
+5. Rutina DHT11 con secuencia de inicio, lectura de 40 bits y comprobación de checksum.
+6. Lazo principal que lee entradas, actualiza ventanas e iluminación, consulta el DHT11 y actualiza salidas.
+
+## Parámetros definidos en el código
+| Parámetro | Valor |
+|---|---:|
+| Reloj de PL | 50 MHz |
+| Frecuencia PWM de servos | 50 Hz nominal |
+| Retención de LEDs PIR | 100 ciclos de 50 ms = 5 s |
+| Encendido del ventilador | Temperatura ≥ 23 °C |
+| Apagado del ventilador | Temperatura ≤ 21 °C |
+| Ventana abierta / cerrada | 90° / 0° |
 
 ## Dificultades y retos de ingeniería
 Durante el desarrollo fue necesario resolver retos de integración y temporización:
