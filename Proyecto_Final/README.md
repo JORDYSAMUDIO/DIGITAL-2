@@ -34,20 +34,6 @@ La captura original del Block Design se conserva en [`media/diagrams/vivado_bloc
 
 El diagrama muestra el Zynq7 Processing System, dos AXI GPIO, dos AXI Timer, AXI SmartConnect, Processor System Reset y las interfaces externas `sensores_in`, `actuadores_out`, `dht11`, `servo1_pwm` y `servo2_pwm`.
 
-## Estructura del repositorio
-```text
-NEXA-DOMO-FPGA/
-├── README.md
-├── docs/
-│   ├── 01_project/
-│   ├── 02_architecture/
-│   ├── 03_implementation/
-│   ├── 04_challenges/
-│   ├── 05_validation/
-│   └── 06_conclusions/
-├── media/diagrams/
-└── software/vitis/src/main.c
-```
 
 ## Dificultades y retos de ingeniería
 Durante el desarrollo fue necesario resolver retos de integración y temporización:
