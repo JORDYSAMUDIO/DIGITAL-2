@@ -28,7 +28,7 @@ Diseñar e implementar un sistema domótico asistencial sobre la plataforma Zybo
 | Ventanas | Dos salidas PWM de temporizadores AXI | PWM nominal de 50 Hz; posiciones usadas por la lógica: 0° y 90°. |
 
 ## Arquitectura
-La captura original del Block Design se conserva en [`media/diagrams/vivado_block_design.jpeg`](Docs/vivado_block_design.jpeg).
+La captura original del Block Design se conserva en [`Docs/vivado_block_design.jpeg`](Docs/vivado_block_design.jpeg).
 
 ![Block Design de Vivado](Docs/vivado_block_design.jpeg)
 
@@ -67,12 +67,11 @@ El equipo reporta que el sistema funcionó satisfactoriamente en el montaje fina
 - Publicar los proyectos fuente de Vivado y Vitis y los archivos de restricciones para facilitar la reproducción completa.
 
 ## Código fuente
-El firmware disponible está en [`software/vitis/src/main.c`](src/main.c).
+El firmware disponible está en [`src/main.c`](src/main.c).
 
 ## Autores
 - Jordy Andrey Samudio Garcia
 - Andrés Felipe Vega Bermeo
 - Juan Carlos Salcedo Cabra
 
----
-**Nota sobre el contenido entregado:** el ZIP recibido contenía `main.c`, una imagen JPEG del Block Design y un README anterior. No incluía el proyecto fuente de Vivado, archivo XDC, plataforma/proyecto Vitis, archivos HDL, pruebas automatizadas ni reportes de laboratorio. Por eso esta reorganización documenta lo disponible y no inventa esos archivos.
+
